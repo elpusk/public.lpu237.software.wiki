@@ -16,6 +16,7 @@ magnetic card 읽기 기능은 OPOS 규격에 따라 다중 프로세스 미지�
 * magnetic card 읽기 기능을 제공하는 tg_lpu237_dll.dll 버전 3.x 는 이 mode를 사용 하지만, 하나의 프로세스에게만 magnetic card 데이터를 전송 할 수 있다. 그러나 서로 다른 프로세스에서 tg_lpu237_dll.dll과 tg_lpu237_ibutton.dll 를 동시 사용 가능하다.
 * lpu237 firmware 업데이트 기능을 제공하는  tg_lpu237_fw.dll 버전 3.x 는 이 mode를 사용 하지만, firmware 기능 변경이라는 특성 상, 동시에 다수의 프로세스서 사용 할 수 없다.
 * lpu237의 중요 설정 값, 변경을 지원하는 tg_lpu237_tools.dll v1.x 는 mode를 사용 한다. 따라서  tg_lpu237_ibutton.dll 도 동시에 사용 가능 하다.
+<BR>
 ![NDM mode에서 OPOS 이용 프로그램.](https://github.com/elpusk/public.lpu237.software/blob/main/img/ndm_opos_app.jpg)<BR>
 ![NDM mode에서 user 프로그램.](https://github.com/elpusk/public.lpu237.software/blob/main/img/ndm_user_app.jpg)<BR>
 ![NDM mode에서 user 설정 프로그램.](https://github.com/elpusk/public.lpu237.software/blob/main/img/ndm_user_setting.jpg)<BR>
