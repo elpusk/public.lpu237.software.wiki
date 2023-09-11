@@ -11,7 +11,7 @@
   * version 4.x - Windows native API _**or**_ [NDM](https://github.com/elpusk/public.lpu237.software/wiki/NDM)
 # 설정 파일
 * 위치 및 이름(순서 대로 우선 순위)
-  * tg_lpu237_ibutton.dll 와 같은 폴더의 lpu230_ibutton_api.ini (version 4.x)또는
+  * tg_lpu237_ibutton.dll 와 같은 폴더의 tg_lpu230_ibutton.ini (version 4.x)또는
   * %ProgramData%\Elpusk\00000006\tg_lpu237_ibutton\tg_lpu237_ibutton.ini (version 4.x)또는 
   * %ProgramData%\Easyset\00000000\tg_lpu237_ibutton\tg_lpu237_ibutton.ini (version 4.x)또는
   * Windows API `SHGetFolderPath( NULL,CSIDL_PERSONAL | CSIDL_FLAG_CREATE,NULL,SHGFP_TYPE_CURRENT,sPersonalFolder)`를 호출해서 sPersonalFolder 에서 얻을 수 있는 폴더의 하위 폴더 중 "Elpusk\lpu230\lpu230_ibutton_api.ini" 또는
