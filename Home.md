@@ -31,3 +31,88 @@ magnetic card 읽기 기능은 OPOS 규격에 따라 다중 프로세스 미지�
 ![Direct mode에서 user 프로그램.](https://github.com/elpusk/public.lpu237.software/blob/main/img/direct_user_app.jpg)<BR>
 ![Direct mode에서 user firmware update 프로그램.](https://github.com/elpusk/public.lpu237.software/blob/main/img/direct_user_update.jpg)<BR>
  
+## Dual mode version
+* 이 버전은 ini 설정 파일을 이용하여, 각 지원 dll 이 Direct mode 또는 NDM mode 를 사용 할 지 결정 할 수 있다.
+* i-button 읽기 기능을 제공하는 [tg_lpu237_ibutton.dll](https://github.com/elpusk/public.lpu237.software/wiki/tg_lpu237_ibutton.dll) 버전 4.x 는 이 mode를 지원한다. 
+* magnetic card 읽기 기능을 제공하는 [tg_lpu237_dll.dll](https://github.com/elpusk/public.lpu237.software/wiki/tg_lpu237_dll.dll) 버전 4.x 는 이 mode를 지원한다. 
+* lpu237 firmware 업데이트 기능을 제공하는  [tg_lpu237_fw.dll](https://github.com/elpusk/public.lpu237.software/wiki/tg_lpu237_fw.dll) 버전 4.x 는 이 mode를 지원한다.
+* lpu237의 중요 설정 값, 변경을 지원하는 [tg_lpu237_tools.dll](https://github.com/elpusk/public.lpu237.software/wiki/tg_lpu237_tools.dll) 버전 4.x 는 이 mode를 지원한다.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
