@@ -10,7 +10,7 @@ Description [lpu237 software components](https://github.com/elpusk/public.lpu237
 magnetic card 읽기 기능은 OPOS 규격에 따라 다중 프로세스 미지원 하며, i-button 읽기 기능은 OPOS 규격에 제한이 없어서, 다중 프로세스 지원하다.
 
 
-## NDM mode version
+## [NDM](./NDM.md) mode version
 * 이 버전은 lpu237 과 통신 시, ng_DevManager.exe 라는 프로그램이 중간에 memory mapped IPC를 이용하여, 동기화 기능을 제공한다. 
 * i-button 읽기 기능을 제공하는 tg_lpu237_ibutton.dll 버전 3.x 는 이 mode를 사용 하여, 다수의 프로세스에게 동시에 읽은 i-button 데이터를 전송 할 수 있다.
 * magnetic card 읽기 기능을 제공하는 tg_lpu237_dll.dll 버전 3.x 는 이 mode를 사용 하지만, 하나의 프로세스에게만 magnetic card 데이터를 전송 할 수 있다. 그러나 서로 다른 프로세스에서 tg_lpu237_dll.dll과 tg_lpu237_ibutton.dll 를 동시 사용 가능하다.
