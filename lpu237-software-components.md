@@ -5,10 +5,10 @@
 ## OposLpu230.dll
 ## OposLpu230Lock.dll
 ## tg_rom.dll
-## tg_lpu237_dll.dll
-## tg_lpu237_fw.dll
-## tg_lpu237_ibutton.dll
-## tg_lpu237_tools.dll
+## [tg_lpu237_dll.dll](https://github.com/elpusk/public.lpu237.software/wiki/tg_lpu237_dll.dll)
+## [tg_lpu237_fw.dll](https://github.com/elpusk/public.lpu237.software/wiki/tg_lpu237_fw.dll)
+## [tg_lpu237_ibutton.dll](https://github.com/elpusk/public.lpu237.software/wiki/tg_lpu237_ibutton.dll)
+## [tg_lpu237_tools.dll](https://github.com/elpusk/public.lpu237.software/wiki/tg_lpu237_tools.dll)
 ## tg_lpu237_jni.dll
 ## ng_DevManager.exe
 ## ng_ManagerCtl.exe
