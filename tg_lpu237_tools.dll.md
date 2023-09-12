@@ -6,8 +6,8 @@
 * 기능
   * lpu23x 중요 설정값 변경.
 * 필요 library
-  * version 1.x - Windows native API.
-  * version 4.x - Windows native API _**or**_ [NDM](https://github.com/elpusk/public.lpu237.software/wiki/NDM)
+  * version 1.x - Windows native API and tg_rom.dll.
+  * version 4.x - Windows native API and tg_rom.dll _**or**_ [NDM](https://github.com/elpusk/public.lpu237.software/wiki/NDM)
 # 설정 파일
 * 위치 및 이름(순서 대로 우선 순위)
   * tg_lpu237_tools.dll 와 같은 폴더의 tg_lpu237_tools.ini (version 4.x)또는
