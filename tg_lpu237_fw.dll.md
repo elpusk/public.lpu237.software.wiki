@@ -6,9 +6,9 @@
 * 기능
   * firmware 업데이트.
 * 필요 library
-  * version 1.x - Windows native API.
-  * version 3.x - Windows native API _**and**_ [NDM](https://github.com/elpusk/public.lpu237.software/wiki/NDM)
-  * version 4.x - Windows native API _**or**_ [NDM](https://github.com/elpusk/public.lpu237.software/wiki/NDM)
+  * version 1.x - Windows native API and tg_rom.dll.
+  * version 3.x - Windows native API and tg_rom.dll _**and**_ [NDM](https://github.com/elpusk/public.lpu237.software/wiki/NDM)
+  * version 4.x - Windows native API and tg_rom.dll _**or**_ [NDM](https://github.com/elpusk/public.lpu237.software/wiki/NDM)
 # 설정 파일
 * 위치 및 이름(순서 대로 우선 순위)
   * tg_lpu237_fw.dll 와 같은 폴더의 tg_lpu230_fw.ini (version 4.x)또는
