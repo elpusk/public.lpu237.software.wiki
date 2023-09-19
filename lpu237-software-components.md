@@ -2,7 +2,7 @@
 
 ## lpu230.exe
 ## ng_DDL_hid.dll
-## OposLpu230.dll
+## [OposLpu230.dll](https://github.com/elpusk/public.lpu237.software/wiki/OposLpu230.dll)
 ## [OposLpu230Lock.dll](https://github.com/elpusk/public.lpu237.software/wiki/OposLpu230Lock.dll)
 ## tg_rom.dll
 ## [tg_lpu237_dll.dll](https://github.com/elpusk/public.lpu237.software/wiki/tg_lpu237_dll.dll)
