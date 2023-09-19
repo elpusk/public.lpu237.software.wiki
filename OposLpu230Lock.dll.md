@@ -12,8 +12,8 @@
   * OposLpu230Lock.dll 와 같은 폴더의 OposLpu230Lock.ini 또는
   * %ProgramData%\Elpusk\00000006\OposLpu230Lock\OposLpu230Lock.ini (version 1.14.2 이상)또는 
   * %ProgramData%\Easyset\00000000\OposLpu230Lock\OposLpu230Lock.ini (version 1.14.2 이상)또는
-  * Windows API `SHGetFolderPath( NULL,CSIDL_PERSONAL | CSIDL_FLAG_CREATE,NULL,SHGFP_TYPE_CURRENT,sPersonalFolder)`를 호출해서 sPersonalFolder 에서 얻을 수 있는 폴더의 하위 폴더 중 "Elpusk\lpu230\OposLpu230Lock.ini" (version 1.14.2 이상) 또는
-  * Windows API `SHGetFolderPath( NULL,CSIDL_PERSONAL | CSIDL_FLAG_CREATE,NULL,SHGFP_TYPE_CURRENT,sPersonalFolder)`를 호출해서 sPersonalFolder 에서 얻을 수 있는 폴더의 하위 폴더 중  "Easyset\lpu230\OposLpu230Lock.ini"(version 1.14.2 이상)
+  * Windows API `SHGetFolderPath( NULL,CSIDL_PERSONAL | CSIDL_FLAG_CREATE,NULL,SHGFP_TYPE_CURRENT,sPersonalFolder)`를 호출해서 sPersonalFolder 에서 얻을 수 있는 폴더의 하위 폴더 중 "Elpusk\lpu230\lpu230Lock.ini" (모든 버전) 또는
+  * Windows API `SHGetFolderPath( NULL,CSIDL_PERSONAL | CSIDL_FLAG_CREATE,NULL,SHGFP_TYPE_CURRENT,sPersonalFolder)`를 호출해서 sPersonalFolder 에서 얻을 수 있는 폴더의 하위 폴더 중  "Easyset\lpu230\lpu230Lock.ini"(모든 버전)
 * Section
   * "LogSetting" - 로그파일 설정( 모든 버전 )
     * "logenable" 키 - 1 이면 로그 파일 생성, 0 이면 미생성.
@@ -31,6 +31,10 @@
         * version 1.14.2 미만에서 발생하는 missing code.
         * 과거 프로그램 호환성을 위한 값.
         * MS POS.for.net 으로 test 프로그램 작성해 보면, missing 확인 가능.
+  * 버전별 차이
+    * version 1.14.2 이상에서는 OposLpu230Lock.ini 또는 lpu230Lock.ini 에 모든 session 과 key가 있음.
+    * version 1.14.2 미만에서는 OposLpu230Lock.ini 는 "keylock" session 만 있고, lpu230Lock.ini 에 "LogSetting" session 만 있음.
+    * version 1.14.2 미만에서는 OposLpu230Lock.ini 는 항상 OposLpu230Lock.dll 과 동일한 폴더에 있어야 함.
 
 * 예시
 ```
