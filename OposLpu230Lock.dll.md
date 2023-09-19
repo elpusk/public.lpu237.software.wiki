@@ -6,6 +6,7 @@
   * i-button 을 읽어, OPOS CCO에 KeyLOck 값을 전달하는 SO(service object).
 * library 종속
   * OPOS [CCO v1.14.1](http://monroecs.com/oposccos_current.htm) 에서 이 파일을 사용함.
+  * %ProgramFiles(x86)%\Easyset\lpu230\bin\components\x86\tg_lpu237_ibutton.dll 를 내부적으로 사용.
 # 설정 파일
 * 위치 및 이름(순서 대로 우선 순위)
   * OposLpu230Lock.dll 와 같은 폴더의 OposLpu230Lock.ini 또는
