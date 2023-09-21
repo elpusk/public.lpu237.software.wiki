@@ -22,8 +22,8 @@
     * "logtimetick" - 1 이면 로깅시, system tick 값 추가.
   * "keylock" - mode 설정
     * "size" - 8(기본값) 또는 6. ibutton key 값의 바이트 단위 길이.
-    * "generate_exception_setbinaryconversion" - 0(기본값) 또는 1
-      * 0 - binaryconversion 기본값이 OPOS_BC_DECIMAL(2)로 설정됨.
+    * "generate_exception_setbinaryconversion" - 0 또는 1 (기본값)
+      * 0 - binaryconversion 기본값이 OPOS_BC_NONE(0)로 설정됨.
         * setbinaryconversion method를 호출해도, exception 발생하지 않음.
         * version 1.14.2 미만에서 발생하는 missing code를 수정함.
       * 1 - binaryconversion 기본값이 OPOS_BC_NIBBLE(1) 로 설정됨. 
@@ -50,13 +50,13 @@ logtimetick = 1
 ; ibutton data size 6 byte or 8 bytes( default )
 size = 8
 
-; 0 - not generates exception in setbinaryconversion request.( default, from v1.14.2)
+; 0 - not generates exception in setbinaryconversion request.( from v1.14.2)
 ; In this case, binaryconversion default value is OPOS_BC_DECIMAL.
 ;
-; 1 - generates exception in setbinaryconversion request.( for compatability, less then v1.14.2)  
+; 1 - generates exception in setbinaryconversion request.( default, for compatability, less then v1.14.2)  
 ; In this case, binaryconversion default value is OPOS_BC_NIBBLE.
 ; this case is missing code, but older user can be need this action for compatability.
-generate_exception_setbinaryconversion = 0
+generate_exception_setbinaryconversion = 1
 ```
 
 
