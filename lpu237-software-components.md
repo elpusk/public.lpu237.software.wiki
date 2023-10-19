@@ -1,6 +1,6 @@
 # the descritption of lpu237 software components
 
-## lpu230.exe
+## [lpu230.exe](https://github.com/elpusk/public.lpu237.software/wiki/lpu230.exe)
 ## ng_DDL_hid.dll
 ## [OposLpu230.dll](https://github.com/elpusk/public.lpu237.software/wiki/OposLpu230.dll)
 ## [OposLpu230Lock.dll](https://github.com/elpusk/public.lpu237.software/wiki/OposLpu230Lock.dll)
