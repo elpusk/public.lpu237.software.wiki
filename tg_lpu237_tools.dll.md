@@ -1,5 +1,5 @@
 # 기본 정보
-* 이름 - tg_lpu237_tools.dll
+* 이름 - tg_lpu237_tools.dll v4.1
 * 형식 - Windows w32 regular Dynamic linked library,
 * 지원 OS - Windows 10 x86, x64, Windows 11 x64
 * head file - tg_lpu237_tools.h
@@ -40,6 +40,14 @@ io = 0	; 0 - default(if the ng_devmgmt is running, use it, else use directIO),  
 ```cpp
 #pragma once
 
+/*!
+*   code example is https://github.com/elpusk/example.lpu237
+*	2022.11.	- coding starting.......
+*	2022.11.24 - release v1.0 .  add LPU237_tools_msr_set_default().
+*	2023.08.23 - add LPU237_TOOLS_INF_USBVCOM
+*	2023.10.12 - release 4.1. supports i-button range.( from callisto v3.23, ganymede v5.22 and europa v1.1 )
+*
+*/
 #include <Windows.h>
 
 /*!
@@ -48,6 +56,8 @@ io = 0	; 0 - default(if the ng_devmgmt is running, use it, else use directIO),  
 #define	LPU237_TOOLS_SIZE_ID				16			//device ID is 16 bytes.
 #define	LPU237_TOOLS_SIZE_NAME				16			//device Name is 16 bytes.
 #define	LPU237_TOOLS_SIZE_VERSION			4			//firmware version is 4 bytes.
+#define	LPU237_TOOLS_IBUTTON_RANGE_OFFSET_MIN	0		//the minimum offset of i-button range.(from v4.1)
+#define	LPU237_TOOLS_IBUTTON_RANGE_OFFSET_MAX	15		//the maximum offset of i-button range.(from v4.1)
 
 /*!
 *	return value definition.
@@ -672,4 +682,77 @@ DWORD WINAPI LPU237_tools_msr_get_version_minor( const BYTE *sVersion );
 *
 */
 DWORD WINAPI LPU237_tools_msr_cancel();
+
+/*!
+* function
+*	get the starting offset of i-button key range.
+*
+* parameters
+*	hDev : [in] device handle( return value of LPU237_tools_open() )
+*	pc_offset : [in/out] A pointer to unsigned char buffer. offset( 0~ 15 )
+*			this value cannot be NULL(0).
+*
+* return
+* 	if error, return LPU237_TOOLS_RESULT_ERROR
+*	else LPU237_TOOLS_RESULT_SUCCESS
+*/
+DWORD WINAPI LPU237_tools_msr_get_ibutton_start_zero_base_offset_of_range(HANDLE hDev, BYTE* pc_offset);
+
+/*!
+* function
+*	set the starting offset of i-button key range.
+*
+* parameters
+*	hDev : [in] device handle( return value of LPU237_tools_open() )
+*	c_offset : [in] unsigned char buffer. offset( 0~ 15 )
+*
+* return
+* 	if error, return LPU237_TOOLS_RESULT_ERROR
+*	else LPU237_TOOLS_RESULT_SUCCESS
+*/
+DWORD WINAPI LPU237_tools_msr_set_ibutton_start_zero_base_offset_of_range(HANDLE hDev, BYTE c_offset);
+
+
+/*!
+* function
+*	get the ending offset of i-button key range.
+*
+* parameters
+*	hDev : [in] device handle( return value of LPU237_tools_open() )
+*	pc_offset : [in/out] A pointer to unsigned char buffer. offset( 0~ 15 )
+*			this value cannot be NULL(0).
+*
+* return
+* 	if error, return LPU237_TOOLS_RESULT_ERROR
+*	else LPU237_TOOLS_RESULT_SUCCESS
+*/
+DWORD WINAPI LPU237_tools_msr_get_ibutton_end_zero_base_offset_of_range(HANDLE hDev, BYTE* pc_offset);
+
+/*!
+* function
+*	set the ending offset of i-button key range.
+*
+* parameters
+*	hDev : [in] device handle( return value of LPU237_tools_open() )
+*	c_offset : [in] unsigned char buffer. offset( 0~ 15 )
+*
+* return
+* 	if error, return LPU237_TOOLS_RESULT_ERROR
+*	else LPU237_TOOLS_RESULT_SUCCESS
+*/
+DWORD WINAPI LPU237_tools_msr_set_ibutton_end_zero_base_offset_of_range(HANDLE hDev, BYTE c_offset);
+
+/*!
+* function
+*	is supported ibutton range.
+*
+* parameters
+*	hDev : [in] device handle( return value of LPU237_tools_open() )
+*	pc_support : [in/out] 1 - be supported, 0 -not be suported
+*
+* return
+*	if success, return LPU237_TOOLS_RESULT_SUCCESS
+*	else return LPU237_TOOLS_RESULT_ERROR
+*/
+DWORD WINAPI LPU237_tools_msr_is_support_ibutton_range(HANDLE hDev, BYTE* pc_support);
 ```
