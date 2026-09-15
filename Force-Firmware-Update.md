@@ -1,17 +1,18 @@
-# lpu238 europa 를 lpu237 ganymede 로 변경
+# Changing LPU238 Europa to LPU237 Ganymede
 
-## firmware 파일 확보
+## Obtaining the Firmware File
 
-- 2025.09.15 기준으로 최신 firmware 가 저장된 rom 파일을 [repo](https://github.com/elpusk/public.lpu237.firmware/blob/main/lpu23x/lpu23x_00036_sbom.zip) 에서 다운로드
-- 다운로드한 파일을 압축해제 후, rom 폴더에 lpu23x_00036.rom 가 있는지 확인한다.
+* As of **September 15, 2025**, download the ROM file containing the latest firmware from the [repository](https://github.com/elpusk/public.lpu237.firmware/blob/main/lpu23x/lpu23x_00036_sbom.zip).
+* Extract the downloaded archive and verify that `lpu23x_00036.rom` exists in the `rom` folder.
 
-## mapper(lpu230.exe) 를 이용한 강제 펨웨어 변경
+## Forcing a Firmware Change Using Mapper (`lpu230.exe`)
 
-- firmware 를 변경 할 msr, ibutton reader 를 연결
-- mapper 에서 "Selects Device" 버튼을 눌러 통신채널을 연결
-- 하나의 rom 파일에서 수동으로 firmware 를 선택하기 위해, 하단 "information" groupbox 에서 "full info" radio 버튼을 선택
-- "Update Firmware" 버튼을 선택 후, 위 애서 다운받은 lpu23x_00036.rom 을 선택 후, 하단의 dropbox 에서 "ganymede" 를 선택.
+* Connect the MSR or iButton reader whose firmware you want to change.
+* In Mapper, click the **"Selects Device"** button to establish the communication channel.
+* To manually select the firmware from a single ROM file, select the **"Full Info"** radio button in the **"Information"** group box at the bottom.
+* Click the **"Update Firmware"** button, select the `lpu23x_00036.rom` file downloaded above, and then select **"Ganymede"** from the drop-down list at the bottom.
+
 <img width="482" height="452" alt="image" src="https://github.com/user-attachments/assets/ae4cdcb1-ff5c-46e5-90de-cfd4ba21b653" />
 
-- 업데이트를 시작한다.
-- 업데이트 종료 후, "Device Name" 이 "ganymede" 로 변경 되었는지 확인.
+* Start the firmware update.
+* After the update is complete, verify that **"Device Name"** has changed to **"Ganymede"**.
