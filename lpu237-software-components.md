@@ -42,6 +42,8 @@
 
 ## [OposLpu230Lock.dll](https://github.com/elpusk/public.lpu237.software/wiki/OposLpu230Lock.dll)
 
+## [lpu230_opos.exe](https://github.com/elpusk/public.lpu237.software/wiki/lpu230_opos.exe)
+
 ## tg_rom.dll
 
 ## tg_lpu237_jni.dll
