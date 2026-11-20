@@ -36,6 +36,26 @@
   - 다시 마우스로 설치 후, 설치 확인.
   - 제어판에서 삭제 후, 삭제 확인.
   
+## bat 파일 작업 절차
+1. 관리자 권한으로 변경
+2. lpu230을 위한 service 프로그램 중지 시도(에러 나도 무시)
+3. lpu230을 위한 service 삭제 시도(에러 나도 무시)
+4. OPOS Service Object 등록 삭제 시도(에러 나도 무시)
+5. 기타 path 삭제 시도(에러 나도 무시)
+6. 설치된 프로그램 파일 삭제 시도(에러 나도 무시)
+7. 설치된 ini 파일 삭제 시도(에러 나도 무시)
+8. 설치된 xml 파일 삭제 시도(에러 나도 무시)
+9. 설치된 start menu 파일 삭제 시도(에러 나도 무시)
+10. 설치된 start menu 파일 삭제 시도(에러 나도 무시)
+11. 설치 프로그램 uninstall 시도(에러 나도 무시)
+12. 1.8.69 ~ 1.8.75 까지 instller GUID 레지스트리 키 삭제 시도
+  - HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\ 에 있는
+  - HKLM\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\ 에 있는
+  - HKLM\SOFTWARE\Classes\Installer\Products\ 에 있는
+  - HKLM\SOFTWARE\Classes\Installer\Features\ 에 있는
+  - HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-18\Products\ 에 있는
+13. `HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-18\Components` 키, components_backup.reg 으로 백업
+14. 'HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-18\Components' 에서 서브키의 value data 에 "Easyset\00000000\lpu230" 나 "Easyset\lpu230" 를 포함하면 그 서브키 삭제
 
 ```
 @echo off
